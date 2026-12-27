@@ -1,6 +1,6 @@
 # Hi, I'm Kristofers 👋
 
-IT specialist based in Latvia. I build data tools and web interfaces, mostly with Python, SQL and JavaScript.
+IT specialist based in Sleaford, UK. I build data tools and web interfaces, mostly with Python, SQL and JavaScript.
 
 **Languages:** Python, JavaScript, SQL, PHP, HTML, CSS  
 **Data:** SQLite, MS SQL Server, MS Access, Excel  
